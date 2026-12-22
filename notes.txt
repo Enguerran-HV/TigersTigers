@@ -61,32 +61,39 @@ I - Apprendre les bases
         - HUD : 
        
 
-II - Premier prototype
-    - Besoins : 
-            - Déplacements selon des entrées claviers
-            - Limite de l'écran
-            - Scroll de la caméra (suivie d'un chemin)
-            - Collisione avec le décors
-            - Collectable (piece et coffre) (collision avec objets + score)
-            - Placement enemie 
-            - Gestion des dégats (Collision avec enemies + perte de vie)
-            - Ecran start, game over, fin 
-            - Ajout projectile d'attaque (orientation deplacement)
-            - Elimination des enemies (collision projectils-enemies)
-            - Amélioration avec points et trésors gagner 
-            - Selection levels
-            - Histoire ?
+II - Premier prototype 
+		- Déplacements 
+			- Créer des entrées clavier basique
+				- ZQSD
+				- Fonction déplacement	
+					- Si touche appuyé modifie position x y, possibilité de diagonal
+		- Limite de l'écran
+			- Ne pas dépasser la limite de l'écran fixer dans les paramètres du projet
+		- Scroll de la caméra (suivie d'un chemin)
+			- Déplacement forcer de la caméra via un traveling 
+		- Collisione avec le décors
+			- Ne pas entrer dans les objets fixes
+			- Bruit pour indiquer collision
+		- Collectable (piece et coffre)
+			- Bruit de récupération
+			- Affichage de scrore / logo si récupérer
+		- Enemies
+			- Statique, déplacement constant selon chemin, suivie de joueur, déplacement si répérage joueur
+		- Gestion des dégats (Collision avec enemies + perte de vie)
+		- Ecran start, game over, fin 
+		- Ajout projectile d'attaque (orientation deplacement)
+		- Elimination des enemies (collision projectils-enemies)
+		- Amélioration avec points et trésors gagner 
+		- Selection levels
+		- Histoire ?
 
-    - Réalistion : 
 
 
 III - Sprites et animations
-    - Besoins : 
-        - Personnage : 2D de base, animation de déplacment, de dégats
-        - Enemies : 2D de base, animation idle et /ou de déplacement selon type, de destruction
-        - Décors : 2D de base, variantes aléatoires
-    - Réalistion : 
-        -
+	- Personnage : 2D de base, animation de déplacment, de dégats
+	- Enemies : 2D de base, animation idle et /ou de déplacement selon type, de destruction
+	- Décors : 2D de base, variantes aléatoires
+
 
 
 IV - Conclusion

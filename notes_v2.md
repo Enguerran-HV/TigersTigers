@@ -91,7 +91,9 @@ On ne peut pas remonter avant d'avoir pris l'objet important.
 
 ### Niveaux
 
-- **[Décidé]** Il faut réussir un niveau pour accéder au suivant.
+- **[Décidé]** Réussir un niveau débloque le suivant, sans rien payer.
+- **[Décidé]** Chaque nouveau niveau est plus dur, mais rapporte plus.
+- **[Décidé]** La monnaie sert uniquement aux upgrades.
 - **[Proposé]** Chaque zone apporte une idée nouvelle, pas seulement des ennemis plus forts : zone sombre, courants qui poussent le joueur, passages étroits.
 - **[Proposé]** Pour la variété : dessiner des morceaux de niveau à la main et les enchaîner dans un ordre aléatoire, plutôt que tout générer.
 
@@ -167,6 +169,7 @@ But : une plongée amusante, sans aucune upgrade.
 
 - **Taille du prototype :** s'en tenir à la phase A avant d'ajouter le reste.
 - **Équilibrage :** des upgrades trop fortes rendent le jeu trop facile ; trop chères, elles le rendent répétitif.
+- **Récompenses :** si un niveau facile rapporte presque autant qu'un dur, le joueur le refera en boucle au lieu d'avancer.
 - **Hasard :** des niveaux entièrement générés seraient difficiles pour un premier projet.
 - **Temps :** graphismes, animations et équilibrage prendront sans doute plus de temps que les mécaniques.
 
@@ -177,7 +180,6 @@ But : une plongée amusante, sans aucune upgrade.
 - [ ] Combien de temps dure une plongée ?
 
 Avant la phase B :
-- [ ] Réussir un niveau suffit-il à débloquer le suivant, ou faut-il aussi le payer ?
 - [ ] Y a-t-il une vraie fin, ou un jeu sans fin au score ?
 
 Plus tard :

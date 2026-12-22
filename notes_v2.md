@@ -95,7 +95,24 @@ On ne peut pas remonter avant d'avoir pris l'objet important.
 - **[Décidé]** Chaque nouveau niveau est plus dur, mais rapporte plus.
 - **[Décidé]** La monnaie sert uniquement aux upgrades.
 - **[Proposé]** Chaque zone apporte une idée nouvelle, pas seulement des ennemis plus forts : zone sombre, courants qui poussent le joueur, passages étroits.
-- **[Proposé]** Pour la variété : dessiner des morceaux de niveau à la main et les enchaîner dans un ordre aléatoire, plutôt que tout générer.
+
+### Génération aléatoire des niveaux
+
+**[Décidé]** Dessiner environ 10 morceaux de niveau (layouts) à la main, d'environ 10 cases de large sur 20 de haut. Le jeu en tire au hasard et les empile.
+
+Règles **[Proposé]** :
+1. **Raccords :** le bas d'un morceau colle toujours avec le haut du suivant. Le plus simple : la même ouverture partout, par exemple les 4 cases du milieu.
+2. **Toujours un passage :** chaque morceau se traverse à la descente comme à la remontée.
+3. **Pas de doublon :** un morceau déjà tiré ne revient pas dans la même plongée.
+4. **Début et fin fixes :** un départ calme, et un fond avec l'objet important. Seul le milieu est aléatoire.
+
+Pour varier sans dessiner plus **[Proposé]** :
+- **Effet miroir :** inverser gauche et droite, 10 morceaux en donnent 20.
+- **Contenu aléatoire :** plusieurs emplacements pour ennemis et coffres, le jeu choisit lesquels sont remplis.
+- **Difficulté :** classer les morceaux en facile, moyen et dur. Les premiers niveaux piochent surtout dans les faciles.
+
+Ordre de grandeur : 5 morceaux tirés parmi 10, sans répétition, donnent 30 240 enchaînements.
+
 
 ### Ennemis
 
@@ -137,6 +154,7 @@ But : une plongée amusante, sans aucune upgrade.
 - [ ] Collectables : pièces et coffre
   - [ ] Bruit de récupération
   - [ ] Affichage du score / logo si récupéré
+- [ ] 3 morceaux de niveau pour tester : un facile, un avec un coffre risqué, un avec plus d'ennemis
 - [ ] Objet important en bas, qui déclenche la remontée
 - [ ] Remontée avec le butin
 - [ ] Écran de départ et écran de fin
@@ -149,6 +167,8 @@ But : une plongée amusante, sans aucune upgrade.
 - [ ] Boutique
 - [ ] 4 ou 5 upgrades (permanentes et pour une plongée)
 - [ ] Sélection des niveaux, débloqués en réussissant le précédent
+- [ ] Tirage aléatoire des morceaux de niveau
+- [ ] Passer à environ 10 morceaux, classés par difficulté
 - [ ] Autres types d'ennemis
 - [ ] Projectile d'attaque, orienté selon le déplacement
 - [ ] Élimination des ennemis (collision projectile-ennemi), qui rapporte des points
@@ -178,6 +198,7 @@ But : une plongée amusante, sans aucune upgrade.
 À trancher en testant le prototype :
 - [ ] Que se passe-t-il si le défilement coince le joueur contre un mur ? (De mémoire, dans l'original, on traversait.)
 - [ ] Combien de temps dure une plongée ?
+- [ ] Quelle largeur pour les morceaux ? 10 cases, ou plutôt 14 à 16 pour avoir un chemin sûr et un passage risqué côte à côte ?
 
 Avant la phase B :
 - [ ] Y a-t-il une vraie fin, ou un jeu sans fin au score ?

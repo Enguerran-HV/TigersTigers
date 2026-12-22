@@ -33,47 +33,67 @@ Repères :
 
 ### Idée centrale
 
-**[Décidé]** Une sorte de rogue : les points et les coffres servent à acheter des upgrades et de nouveaux niveaux, pour plus de difficulté et de diversité.
+**[Décidé]** Une sorte de rogue : les points et les coffres servent à acheter des upgrades, et de nouveaux niveaux apportent plus de difficulté et de diversité.
 
 C'est plus précisément un **rogue-lite** : on perd la partie, mais on garde de quoi s'améliorer pour la suivante.
 
-### Boucle de jeu [Proposé]
+### Ce qu'on garde de Tiger! Tiger! [Décidé]
 
-1. Plonger
-2. Ramasser pièces et coffres
-3. Remonter avec le butin (ou mourir)
-4. Acheter des upgrades ou un niveau
-5. Replonger plus loin
+La rejouabilité : obtenir des upgrades pour le personnage. Aucune frustration à corriger dans l'original.
 
-### Prise de risque [Proposé]
+### Boucle de jeu [Décidé]
 
-- Seul ce qu'on remonte est vraiment gagné.
-- Chaque coffre pose un choix : rentrer maintenant ou continuer ?
-- Plus on porte de trésors, plus on est lent.
-- Le retour est plus tendu que l'aller.
+1. Plonger : le défilement est forcé jusqu'en bas du niveau
+2. Ramasser pièces et coffres en chemin
+3. En bas, le défilement s'arrête jusqu'à la récupération de l'objet important
+4. Remonter avec le butin
+5. Acheter des upgrades
+6. Replonger, dans le même niveau ou dans le suivant
 
-### Upgrades [Proposé]
+On ne peut pas remonter avant d'avoir pris l'objet important.
 
-Viser 4 ou 5 upgrades au début, de préférence celles qui changent la façon de jouer.
+### Vie et mort
 
-| Upgrade | Type |
-|---|---|
-| Plus de vie | Classique |
-| Plus de vitesse | Classique |
-| Sac plus grand | Classique |
-| Dash | Change le jeu |
-| Aimant à pièces | Change le jeu |
-| Bouclier qui absorbe un coup | Change le jeu |
-| Remontée d'urgence qui sacrifie la moitié du butin | Change le jeu |
+- **[Décidé]** Une seule vie par plongée, avec des PV qui baissent quand un ennemi touche le joueur.
+- **[Décidé]** Pas de chrono.
+- **[Décidé]** À la mort, on perd 80 % du butin. Une upgrade chère permet d'en garder plus.
+- **[Proposé]** Découper cette upgrade en paliers (perte de 80 %, puis 60 %, puis 40 %), avec un premier palier abordable.
 
-### Niveaux [Proposé]
+### Prise de risque
 
-Chaque zone apporte une idée nouvelle, pas seulement des ennemis plus forts :
-- Zone sombre où l'on voit mal
-- Zone avec des courants qui poussent le joueur
-- Zone avec des passages étroits
+- **[Décidé]** Porter des trésors ne ralentit pas le joueur : ce serait frustrant.
+- **[Proposé]** Comme on ne peut pas rentrer plus tôt, le risque vient du placement : les coffres les plus riches sont dans les endroits dangereux, à côté d'un chemin plus sûr.
+- **[Proposé]** La remontée est plus tendue que la descente.
 
-Pour la variété : dessiner des morceaux de niveau à la main et les enchaîner dans un ordre aléatoire, plutôt que tout générer.
+### Combat
+
+- **[Décidé]** Pas d'attaque dans le premier prototype.
+- **[Décidé]** Ensuite, sans doute une petite attaque dès le début, avec des upgrades de dégâts et de portée.
+- **[Décidé]** Les ennemis tués rapportent des points, la même monnaie que celle ramassée sur le terrain.
+
+### Upgrades
+
+**[Décidé]** Un mélange d'upgrades permanentes et d'upgrades valables pour une seule plongée.
+
+**[Proposé]** Viser 4 ou 5 upgrades au début, de préférence celles qui changent la façon de jouer. La répartition ci-dessous est aussi une proposition.
+
+| Upgrade | Durée | Statut |
+|---|---|---|
+| Garder plus de butin à la mort | Permanente | Décidé |
+| Dégâts de l'attaque | Permanente | Décidé |
+| Portée de l'attaque | Permanente | Décidé |
+| Plus de PV | Permanente | Proposé |
+| Plus de vitesse | Permanente | Proposé |
+| Dash | Permanente | Proposé |
+| Aimant à pièces | Une plongée | Proposé |
+| Bouclier qui absorbe un coup | Une plongée | Proposé |
+| Remontée d'urgence qui sacrifie la moitié du butin | Une plongée | Proposé |
+
+### Niveaux
+
+- **[Décidé]** Il faut réussir un niveau pour accéder au suivant.
+- **[Proposé]** Chaque zone apporte une idée nouvelle, pas seulement des ennemis plus forts : zone sombre, courants qui poussent le joueur, passages étroits.
+- **[Proposé]** Pour la variété : dessiner des morceaux de niveau à la main et les enchaîner dans un ordre aléatoire, plutôt que tout générer.
 
 ### Ennemis
 
@@ -81,6 +101,12 @@ Pour la variété : dessiner des morceaux de niveau à la main et les enchaîner
 - Déplacement constant selon un chemin
 - Suit le joueur
 - Se déplace seulement s'il repère le joueur
+
+### Univers et style
+
+- **[Décidé]** Univers, héros et graphismes sont secondaires pour le moment.
+- **[Décidé]** Plutôt du pixel art, fait avec GIMP ou Inkscape.
+- **[Proposé]** GIMP plutôt qu'Inkscape : Inkscape fait du dessin vectoriel, peu adapté au pixel art.
 
 ### Histoire
 
@@ -101,26 +127,29 @@ But : une plongée amusante, sans aucune upgrade.
   - [ ] Ne pas entrer dans les objets fixes
   - [ ] Bruit de collision
 - [ ] Limites de l'écran
-- [ ] Défilement forcé de la caméra (travelling, suivi d'un chemin)
+- [ ] Défilement forcé de la caméra vers le bas (travelling, suivi d'un chemin)
+- [ ] Arrêt du défilement en bas du niveau
 - [ ] Un premier ennemi
-- [ ] Dégâts : collision avec un ennemi et perte de vie
+- [ ] Dégâts : collision avec un ennemi et perte de PV
 - [ ] Game over
 - [ ] Collectables : pièces et coffre
   - [ ] Bruit de récupération
   - [ ] Affichage du score / logo si récupéré
+- [ ] Objet important en bas, qui déclenche la remontée
 - [ ] Remontée avec le butin
 - [ ] Écran de départ et écran de fin
 
 ### Phase B - Boucle rogue-lite
 
 - [ ] Garder les points et trésors gagnés entre les parties
+- [ ] Perte de 80 % du butin à la mort
 - [ ] Sauvegarde
 - [ ] Boutique
-- [ ] 4 ou 5 upgrades
-- [ ] Sélection et achat de niveaux
+- [ ] 4 ou 5 upgrades (permanentes et pour une plongée)
+- [ ] Sélection des niveaux, débloqués en réussissant le précédent
 - [ ] Autres types d'ennemis
 - [ ] Projectile d'attaque, orienté selon le déplacement
-- [ ] Élimination des ennemis (collision projectile-ennemi)
+- [ ] Élimination des ennemis (collision projectile-ennemi), qui rapporte des points
 
 ### Phase C - Sprites et animations
 
@@ -143,10 +172,16 @@ But : une plongée amusante, sans aucune upgrade.
 
 ## 6. À décider
 
-- [ ] À la mort, perd-on tout le butin, la moitié ou rien ? (Proposition : la moitié)
-- [ ] Que se passe-t-il si le défilement coince le joueur contre un mur : dégâts, mort ou poussée ?
-- [ ] Qu'est-ce qui plaisait le plus dans Tiger! Tiger!, et qu'est-ce qui agaçait ?
-- [ ] Quel univers et quel héros ?
+À trancher en testant le prototype :
+- [ ] Que se passe-t-il si le défilement coince le joueur contre un mur ? (De mémoire, dans l'original, on traversait.)
+- [ ] Combien de temps dure une plongée ?
+
+Avant la phase B :
+- [ ] Réussir un niveau suffit-il à débloquer le suivant, ou faut-il aussi le payer ?
+- [ ] Y a-t-il une vraie fin, ou un jeu sans fin au score ?
+
+Plus tard :
+- [ ] Quel univers, quel héros, et pourquoi descend-il ?
 
 ---
 
